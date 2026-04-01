@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>MPESB Result 2025</title>
+
+<script>
+function prank() {
+    setTimeout(function() {
+        alert("😜 APRIL FOOL 😜\n\nResult dekhne aaye the na?\nKuch nahi mila 😂");
+    }, 2000);
+}
+</script>
+
+</head>
+
+<body onload="prank()" style="font-family: Arial; text-align:center; margin-top:100px;">
+
+<h2>MPESB Police Constable Result 2025</h2>
+
+<p>Loading your result... Please wait ⏳</p>
+
+<div style="margin-top:20px;">
+<input type="text" placeholder="Application Number"><br><br>
+<input type="text" placeholder="Date of Birth"><br><br>
+<button onclick="prank()">Search Result</button>
+</div>
+
+</body>
+</html>
